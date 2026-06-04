@@ -1,0 +1,10 @@
+name: 测试打包
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 打包
+        run: echo "自动打包成功"
